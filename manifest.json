@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "CF Redirect",
+  "version": "1.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://codeforces.com/problemset/problem/*"
+      ],
+      "js": [
+        "redirect.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
